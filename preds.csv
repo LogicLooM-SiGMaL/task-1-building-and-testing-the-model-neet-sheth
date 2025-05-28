@@ -1,0 +1,998 @@
+,ID,hazard
+0,TEST_1,biological
+1,TEST_2,biological
+2,TEST_3,biological
+3,TEST_4,biological
+4,TEST_5,foreign bodies
+5,TEST_6,biological
+6,TEST_7,biological
+7,TEST_8,biological
+8,TEST_9,foreign bodies
+9,TEST_10,biological
+10,TEST_11,biological
+11,TEST_12,biological
+12,TEST_13,organoleptic aspects
+13,TEST_14,biological
+14,TEST_15,chemical
+15,TEST_16,foreign bodies
+16,TEST_17,allergens
+17,TEST_18,chemical
+18,TEST_19,chemical
+19,TEST_20,biological
+20,TEST_21,foreign bodies
+21,TEST_22,allergens
+22,TEST_23,biological
+23,TEST_24,foreign bodies
+24,TEST_25,allergens
+25,TEST_26,allergens
+26,TEST_27,fraud
+27,TEST_28,biological
+28,TEST_29,allergens
+29,TEST_30,foreign bodies
+30,TEST_31,organoleptic aspects
+31,TEST_32,fraud
+32,TEST_33,allergens
+33,TEST_34,foreign bodies
+34,TEST_35,biological
+35,TEST_36,foreign bodies
+36,TEST_37,allergens
+37,TEST_38,allergens
+38,TEST_39,allergens
+39,TEST_40,allergens
+40,TEST_41,allergens
+41,TEST_42,biological
+42,TEST_43,allergens
+43,TEST_44,fraud
+44,TEST_45,allergens
+45,TEST_46,foreign bodies
+46,TEST_47,allergens
+47,TEST_48,allergens
+48,TEST_49,biological
+49,TEST_50,chemical
+50,TEST_51,foreign bodies
+51,TEST_52,biological
+52,TEST_53,foreign bodies
+53,TEST_54,biological
+54,TEST_55,biological
+55,TEST_56,other hazard
+56,TEST_57,biological
+57,TEST_58,biological
+58,TEST_59,fraud
+59,TEST_60,other hazard
+60,TEST_61,biological
+61,TEST_62,biological
+62,TEST_63,foreign bodies
+63,TEST_64,biological
+64,TEST_65,allergens
+65,TEST_66,biological
+66,TEST_67,biological
+67,TEST_68,biological
+68,TEST_69,biological
+69,TEST_70,biological
+70,TEST_71,biological
+71,TEST_72,biological
+72,TEST_73,biological
+73,TEST_74,biological
+74,TEST_75,biological
+75,TEST_76,fraud
+76,TEST_77,biological
+77,TEST_78,allergens
+78,TEST_79,biological
+79,TEST_80,allergens
+80,TEST_81,foreign bodies
+81,TEST_82,chemical
+82,TEST_83,biological
+83,TEST_84,biological
+84,TEST_85,fraud
+85,TEST_86,fraud
+86,TEST_87,biological
+87,TEST_88,biological
+88,TEST_89,biological
+89,TEST_90,biological
+90,TEST_91,chemical
+91,TEST_92,biological
+92,TEST_93,biological
+93,TEST_94,foreign bodies
+94,TEST_95,allergens
+95,TEST_96,allergens
+96,TEST_97,biological
+97,TEST_98,biological
+98,TEST_99,allergens
+99,TEST_100,biological
+100,TEST_101,chemical
+101,TEST_102,allergens
+102,TEST_103,biological
+103,TEST_104,biological
+104,TEST_105,foreign bodies
+105,TEST_106,chemical
+106,TEST_107,biological
+107,TEST_108,chemical
+108,TEST_109,chemical
+109,TEST_110,biological
+110,TEST_111,biological
+111,TEST_112,allergens
+112,TEST_113,allergens
+113,TEST_114,biological
+114,TEST_115,allergens
+115,TEST_116,biological
+116,TEST_117,fraud
+117,TEST_118,allergens
+118,TEST_119,fraud
+119,TEST_120,allergens
+120,TEST_121,allergens
+121,TEST_122,biological
+122,TEST_123,allergens
+123,TEST_124,allergens
+124,TEST_125,biological
+125,TEST_126,biological
+126,TEST_127,biological
+127,TEST_128,biological
+128,TEST_129,biological
+129,TEST_130,foreign bodies
+130,TEST_131,biological
+131,TEST_132,fraud
+132,TEST_133,biological
+133,TEST_134,biological
+134,TEST_135,biological
+135,TEST_136,biological
+136,TEST_137,allergens
+137,TEST_138,biological
+138,TEST_139,biological
+139,TEST_140,biological
+140,TEST_141,allergens
+141,TEST_142,biological
+142,TEST_143,foreign bodies
+143,TEST_144,fraud
+144,TEST_145,biological
+145,TEST_146,allergens
+146,TEST_147,foreign bodies
+147,TEST_148,fraud
+148,TEST_149,allergens
+149,TEST_150,allergens
+150,TEST_151,biological
+151,TEST_152,allergens
+152,TEST_153,allergens
+153,TEST_154,foreign bodies
+154,TEST_155,biological
+155,TEST_156,allergens
+156,TEST_157,biological
+157,TEST_158,biological
+158,TEST_159,biological
+159,TEST_160,allergens
+160,TEST_161,biological
+161,TEST_162,biological
+162,TEST_163,allergens
+163,TEST_164,biological
+164,TEST_165,biological
+165,TEST_166,biological
+166,TEST_167,biological
+167,TEST_168,biological
+168,TEST_169,biological
+169,TEST_170,biological
+170,TEST_171,biological
+171,TEST_172,biological
+172,TEST_173,foreign bodies
+173,TEST_174,biological
+174,TEST_175,foreign bodies
+175,TEST_176,biological
+176,TEST_177,fraud
+177,TEST_178,allergens
+178,TEST_179,allergens
+179,TEST_180,allergens
+180,TEST_181,biological
+181,TEST_182,allergens
+182,TEST_183,allergens
+183,TEST_184,allergens
+184,TEST_185,allergens
+185,TEST_186,biological
+186,TEST_187,allergens
+187,TEST_188,fraud
+188,TEST_189,allergens
+189,TEST_190,biological
+190,TEST_191,other hazard
+191,TEST_192,allergens
+192,TEST_193,fraud
+193,TEST_194,allergens
+194,TEST_195,biological
+195,TEST_196,biological
+196,TEST_197,packaging defect
+197,TEST_198,other hazard
+198,TEST_199,allergens
+199,TEST_200,allergens
+200,TEST_201,allergens
+201,TEST_202,fraud
+202,TEST_203,allergens
+203,TEST_204,allergens
+204,TEST_205,foreign bodies
+205,TEST_206,foreign bodies
+206,TEST_207,allergens
+207,TEST_208,biological
+208,TEST_209,biological
+209,TEST_210,allergens
+210,TEST_211,foreign bodies
+211,TEST_212,allergens
+212,TEST_213,biological
+213,TEST_214,organoleptic aspects
+214,TEST_215,fraud
+215,TEST_216,allergens
+216,TEST_217,foreign bodies
+217,TEST_218,allergens
+218,TEST_219,allergens
+219,TEST_220,organoleptic aspects
+220,TEST_221,allergens
+221,TEST_222,allergens
+222,TEST_223,biological
+223,TEST_224,allergens
+224,TEST_225,foreign bodies
+225,TEST_226,foreign bodies
+226,TEST_227,biological
+227,TEST_228,biological
+228,TEST_229,fraud
+229,TEST_230,allergens
+230,TEST_231,fraud
+231,TEST_232,foreign bodies
+232,TEST_233,fraud
+233,TEST_234,fraud
+234,TEST_235,biological
+235,TEST_236,allergens
+236,TEST_237,allergens
+237,TEST_238,allergens
+238,TEST_239,fraud
+239,TEST_240,allergens
+240,TEST_241,other hazard
+241,TEST_242,other hazard
+242,TEST_243,other hazard
+243,TEST_244,other hazard
+244,TEST_245,allergens
+245,TEST_246,allergens
+246,TEST_247,foreign bodies
+247,TEST_248,fraud
+248,TEST_249,allergens
+249,TEST_250,packaging defect
+250,TEST_251,allergens
+251,TEST_252,allergens
+252,TEST_253,allergens
+253,TEST_254,allergens
+254,TEST_255,chemical
+255,TEST_256,allergens
+256,TEST_257,allergens
+257,TEST_258,allergens
+258,TEST_259,packaging defect
+259,TEST_260,foreign bodies
+260,TEST_261,biological
+261,TEST_262,allergens
+262,TEST_263,allergens
+263,TEST_264,biological
+264,TEST_265,fraud
+265,TEST_266,fraud
+266,TEST_267,allergens
+267,TEST_268,allergens
+268,TEST_269,biological
+269,TEST_270,allergens
+270,TEST_271,allergens
+271,TEST_272,biological
+272,TEST_273,allergens
+273,TEST_274,foreign bodies
+274,TEST_275,packaging defect
+275,TEST_276,fraud
+276,TEST_277,fraud
+277,TEST_278,fraud
+278,TEST_279,allergens
+279,TEST_280,allergens
+280,TEST_281,biological
+281,TEST_282,fraud
+282,TEST_283,foreign bodies
+283,TEST_284,allergens
+284,TEST_285,biological
+285,TEST_286,biological
+286,TEST_287,fraud
+287,TEST_288,biological
+288,TEST_289,fraud
+289,TEST_290,allergens
+290,TEST_291,biological
+291,TEST_292,allergens
+292,TEST_293,chemical
+293,TEST_294,allergens
+294,TEST_295,allergens
+295,TEST_296,foreign bodies
+296,TEST_297,chemical
+297,TEST_298,allergens
+298,TEST_299,foreign bodies
+299,TEST_300,foreign bodies
+300,TEST_301,biological
+301,TEST_302,allergens
+302,TEST_303,allergens
+303,TEST_304,biological
+304,TEST_305,biological
+305,TEST_306,biological
+306,TEST_307,biological
+307,TEST_308,allergens
+308,TEST_309,foreign bodies
+309,TEST_310,allergens
+310,TEST_311,biological
+311,TEST_312,foreign bodies
+312,TEST_313,allergens
+313,TEST_314,biological
+314,TEST_315,allergens
+315,TEST_316,biological
+316,TEST_317,allergens
+317,TEST_318,allergens
+318,TEST_319,biological
+319,TEST_320,allergens
+320,TEST_321,allergens
+321,TEST_322,allergens
+322,TEST_323,allergens
+323,TEST_324,allergens
+324,TEST_325,biological
+325,TEST_326,other hazard
+326,TEST_327,allergens
+327,TEST_328,allergens
+328,TEST_329,allergens
+329,TEST_330,biological
+330,TEST_331,biological
+331,TEST_332,biological
+332,TEST_333,allergens
+333,TEST_334,biological
+334,TEST_335,biological
+335,TEST_336,biological
+336,TEST_337,biological
+337,TEST_338,allergens
+338,TEST_339,biological
+339,TEST_340,biological
+340,TEST_341,biological
+341,TEST_342,foreign bodies
+342,TEST_343,biological
+343,TEST_344,biological
+344,TEST_345,biological
+345,TEST_346,allergens
+346,TEST_347,allergens
+347,TEST_348,fraud
+348,TEST_349,biological
+349,TEST_350,biological
+350,TEST_351,biological
+351,TEST_352,biological
+352,TEST_353,fraud
+353,TEST_354,biological
+354,TEST_355,biological
+355,TEST_356,biological
+356,TEST_357,biological
+357,TEST_358,biological
+358,TEST_359,allergens
+359,TEST_360,fraud
+360,TEST_361,allergens
+361,TEST_362,biological
+362,TEST_363,biological
+363,TEST_364,allergens
+364,TEST_365,allergens
+365,TEST_366,fraud
+366,TEST_367,allergens
+367,TEST_368,biological
+368,TEST_369,foreign bodies
+369,TEST_370,foreign bodies
+370,TEST_371,allergens
+371,TEST_372,chemical
+372,TEST_373,allergens
+373,TEST_374,allergens
+374,TEST_375,foreign bodies
+375,TEST_376,allergens
+376,TEST_377,foreign bodies
+377,TEST_378,allergens
+378,TEST_379,allergens
+379,TEST_380,biological
+380,TEST_381,foreign bodies
+381,TEST_382,packaging defect
+382,TEST_383,allergens
+383,TEST_384,allergens
+384,TEST_385,foreign bodies
+385,TEST_386,allergens
+386,TEST_387,biological
+387,TEST_388,biological
+388,TEST_389,fraud
+389,TEST_390,allergens
+390,TEST_391,allergens
+391,TEST_392,other hazard
+392,TEST_393,biological
+393,TEST_394,allergens
+394,TEST_395,biological
+395,TEST_396,biological
+396,TEST_397,biological
+397,TEST_398,biological
+398,TEST_399,other hazard
+399,TEST_400,foreign bodies
+400,TEST_401,allergens
+401,TEST_402,biological
+402,TEST_403,allergens
+403,TEST_404,biological
+404,TEST_405,biological
+405,TEST_406,foreign bodies
+406,TEST_407,allergens
+407,TEST_408,foreign bodies
+408,TEST_409,biological
+409,TEST_410,other hazard
+410,TEST_411,biological
+411,TEST_412,fraud
+412,TEST_413,allergens
+413,TEST_414,foreign bodies
+414,TEST_415,allergens
+415,TEST_416,allergens
+416,TEST_417,other hazard
+417,TEST_418,foreign bodies
+418,TEST_419,allergens
+419,TEST_420,foreign bodies
+420,TEST_421,food additives and flavourings
+421,TEST_422,allergens
+422,TEST_423,allergens
+423,TEST_424,biological
+424,TEST_425,allergens
+425,TEST_426,allergens
+426,TEST_427,allergens
+427,TEST_428,biological
+428,TEST_429,biological
+429,TEST_430,allergens
+430,TEST_431,biological
+431,TEST_432,fraud
+432,TEST_433,foreign bodies
+433,TEST_434,other hazard
+434,TEST_435,allergens
+435,TEST_436,foreign bodies
+436,TEST_437,allergens
+437,TEST_438,biological
+438,TEST_439,biological
+439,TEST_440,fraud
+440,TEST_441,foreign bodies
+441,TEST_442,allergens
+442,TEST_443,allergens
+443,TEST_444,foreign bodies
+444,TEST_445,biological
+445,TEST_446,allergens
+446,TEST_447,biological
+447,TEST_448,allergens
+448,TEST_449,biological
+449,TEST_450,biological
+450,TEST_451,allergens
+451,TEST_452,allergens
+452,TEST_453,allergens
+453,TEST_454,allergens
+454,TEST_455,allergens
+455,TEST_456,biological
+456,TEST_457,allergens
+457,TEST_458,allergens
+458,TEST_459,biological
+459,TEST_460,organoleptic aspects
+460,TEST_461,chemical
+461,TEST_462,allergens
+462,TEST_463,biological
+463,TEST_464,foreign bodies
+464,TEST_465,biological
+465,TEST_466,biological
+466,TEST_467,chemical
+467,TEST_468,allergens
+468,TEST_469,allergens
+469,TEST_470,allergens
+470,TEST_471,biological
+471,TEST_472,allergens
+472,TEST_473,allergens
+473,TEST_474,allergens
+474,TEST_475,allergens
+475,TEST_476,foreign bodies
+476,TEST_477,allergens
+477,TEST_478,allergens
+478,TEST_479,allergens
+479,TEST_480,biological
+480,TEST_481,allergens
+481,TEST_482,biological
+482,TEST_483,biological
+483,TEST_484,allergens
+484,TEST_485,biological
+485,TEST_486,biological
+486,TEST_487,allergens
+487,TEST_488,allergens
+488,TEST_489,other hazard
+489,TEST_490,allergens
+490,TEST_491,foreign bodies
+491,TEST_492,allergens
+492,TEST_493,foreign bodies
+493,TEST_494,biological
+494,TEST_495,allergens
+495,TEST_496,biological
+496,TEST_497,biological
+497,TEST_498,biological
+498,TEST_499,packaging defect
+499,TEST_500,biological
+500,TEST_501,allergens
+501,TEST_502,biological
+502,TEST_503,biological
+503,TEST_504,chemical
+504,TEST_505,allergens
+505,TEST_506,foreign bodies
+506,TEST_507,allergens
+507,TEST_508,allergens
+508,TEST_509,allergens
+509,TEST_510,biological
+510,TEST_511,allergens
+511,TEST_512,allergens
+512,TEST_513,allergens
+513,TEST_514,other hazard
+514,TEST_515,fraud
+515,TEST_516,allergens
+516,TEST_517,biological
+517,TEST_518,biological
+518,TEST_519,allergens
+519,TEST_520,allergens
+520,TEST_521,other hazard
+521,TEST_522,biological
+522,TEST_523,allergens
+523,TEST_524,biological
+524,TEST_525,chemical
+525,TEST_526,allergens
+526,TEST_527,biological
+527,TEST_528,foreign bodies
+528,TEST_529,biological
+529,TEST_530,biological
+530,TEST_531,biological
+531,TEST_532,biological
+532,TEST_533,biological
+533,TEST_534,biological
+534,TEST_535,foreign bodies
+535,TEST_536,allergens
+536,TEST_537,allergens
+537,TEST_538,allergens
+538,TEST_539,allergens
+539,TEST_540,fraud
+540,TEST_541,allergens
+541,TEST_542,biological
+542,TEST_543,allergens
+543,TEST_544,allergens
+544,TEST_545,biological
+545,TEST_546,biological
+546,TEST_547,foreign bodies
+547,TEST_548,biological
+548,TEST_549,fraud
+549,TEST_550,biological
+550,TEST_551,foreign bodies
+551,TEST_552,chemical
+552,TEST_553,allergens
+553,TEST_554,chemical
+554,TEST_555,allergens
+555,TEST_556,fraud
+556,TEST_557,fraud
+557,TEST_558,biological
+558,TEST_559,biological
+559,TEST_560,biological
+560,TEST_561,allergens
+561,TEST_562,biological
+562,TEST_563,foreign bodies
+563,TEST_564,biological
+564,TEST_565,foreign bodies
+565,TEST_566,allergens
+566,TEST_567,biological
+567,TEST_568,allergens
+568,TEST_569,foreign bodies
+569,TEST_570,biological
+570,TEST_571,allergens
+571,TEST_572,biological
+572,TEST_573,biological
+573,TEST_574,fraud
+574,TEST_575,biological
+575,TEST_576,biological
+576,TEST_577,foreign bodies
+577,TEST_578,biological
+578,TEST_579,allergens
+579,TEST_580,allergens
+580,TEST_581,biological
+581,TEST_582,fraud
+582,TEST_583,biological
+583,TEST_584,foreign bodies
+584,TEST_585,allergens
+585,TEST_586,allergens
+586,TEST_587,biological
+587,TEST_588,chemical
+588,TEST_589,biological
+589,TEST_590,foreign bodies
+590,TEST_591,allergens
+591,TEST_592,allergens
+592,TEST_593,biological
+593,TEST_594,organoleptic aspects
+594,TEST_595,biological
+595,TEST_596,biological
+596,TEST_597,allergens
+597,TEST_598,allergens
+598,TEST_599,foreign bodies
+599,TEST_600,organoleptic aspects
+600,TEST_601,allergens
+601,TEST_602,food additives and flavourings
+602,TEST_603,biological
+603,TEST_604,organoleptic aspects
+604,TEST_605,biological
+605,TEST_606,foreign bodies
+606,TEST_607,packaging defect
+607,TEST_608,foreign bodies
+608,TEST_609,fraud
+609,TEST_610,biological
+610,TEST_611,biological
+611,TEST_612,allergens
+612,TEST_613,fraud
+613,TEST_614,biological
+614,TEST_615,allergens
+615,TEST_616,fraud
+616,TEST_617,other hazard
+617,TEST_618,allergens
+618,TEST_619,allergens
+619,TEST_620,foreign bodies
+620,TEST_621,allergens
+621,TEST_622,chemical
+622,TEST_623,allergens
+623,TEST_624,chemical
+624,TEST_625,foreign bodies
+625,TEST_626,foreign bodies
+626,TEST_627,allergens
+627,TEST_628,fraud
+628,TEST_629,allergens
+629,TEST_630,allergens
+630,TEST_631,allergens
+631,TEST_632,foreign bodies
+632,TEST_633,biological
+633,TEST_634,biological
+634,TEST_635,allergens
+635,TEST_636,allergens
+636,TEST_637,fraud
+637,TEST_638,biological
+638,TEST_639,biological
+639,TEST_640,biological
+640,TEST_641,allergens
+641,TEST_642,foreign bodies
+642,TEST_643,foreign bodies
+643,TEST_644,biological
+644,TEST_645,allergens
+645,TEST_646,fraud
+646,TEST_647,foreign bodies
+647,TEST_648,foreign bodies
+648,TEST_649,biological
+649,TEST_650,foreign bodies
+650,TEST_651,allergens
+651,TEST_652,biological
+652,TEST_653,biological
+653,TEST_654,foreign bodies
+654,TEST_655,biological
+655,TEST_656,foreign bodies
+656,TEST_657,allergens
+657,TEST_658,allergens
+658,TEST_659,allergens
+659,TEST_660,allergens
+660,TEST_661,allergens
+661,TEST_662,allergens
+662,TEST_663,allergens
+663,TEST_664,allergens
+664,TEST_665,allergens
+665,TEST_666,allergens
+666,TEST_667,chemical
+667,TEST_668,biological
+668,TEST_669,fraud
+669,TEST_670,allergens
+670,TEST_671,allergens
+671,TEST_672,biological
+672,TEST_673,biological
+673,TEST_674,allergens
+674,TEST_675,biological
+675,TEST_676,biological
+676,TEST_677,foreign bodies
+677,TEST_678,allergens
+678,TEST_679,biological
+679,TEST_680,allergens
+680,TEST_681,allergens
+681,TEST_682,allergens
+682,TEST_683,allergens
+683,TEST_684,biological
+684,TEST_685,chemical
+685,TEST_686,other hazard
+686,TEST_687,foreign bodies
+687,TEST_688,allergens
+688,TEST_689,biological
+689,TEST_690,biological
+690,TEST_691,biological
+691,TEST_692,biological
+692,TEST_693,biological
+693,TEST_694,biological
+694,TEST_695,biological
+695,TEST_696,biological
+696,TEST_697,foreign bodies
+697,TEST_698,biological
+698,TEST_699,biological
+699,TEST_700,biological
+700,TEST_701,fraud
+701,TEST_702,foreign bodies
+702,TEST_703,biological
+703,TEST_704,allergens
+704,TEST_705,biological
+705,TEST_706,allergens
+706,TEST_707,biological
+707,TEST_708,foreign bodies
+708,TEST_709,biological
+709,TEST_710,biological
+710,TEST_711,biological
+711,TEST_712,fraud
+712,TEST_713,biological
+713,TEST_714,foreign bodies
+714,TEST_715,biological
+715,TEST_716,biological
+716,TEST_717,fraud
+717,TEST_718,allergens
+718,TEST_719,allergens
+719,TEST_720,allergens
+720,TEST_721,biological
+721,TEST_722,biological
+722,TEST_723,biological
+723,TEST_724,allergens
+724,TEST_725,biological
+725,TEST_726,allergens
+726,TEST_727,biological
+727,TEST_728,biological
+728,TEST_729,biological
+729,TEST_730,biological
+730,TEST_731,allergens
+731,TEST_732,allergens
+732,TEST_733,foreign bodies
+733,TEST_734,chemical
+734,TEST_735,packaging defect
+735,TEST_736,allergens
+736,TEST_737,biological
+737,TEST_738,chemical
+738,TEST_739,allergens
+739,TEST_740,allergens
+740,TEST_741,allergens
+741,TEST_742,allergens
+742,TEST_743,allergens
+743,TEST_744,biological
+744,TEST_745,foreign bodies
+745,TEST_746,allergens
+746,TEST_747,foreign bodies
+747,TEST_748,allergens
+748,TEST_749,allergens
+749,TEST_750,biological
+750,TEST_751,allergens
+751,TEST_752,chemical
+752,TEST_753,allergens
+753,TEST_754,allergens
+754,TEST_755,allergens
+755,TEST_756,allergens
+756,TEST_757,allergens
+757,TEST_758,allergens
+758,TEST_759,allergens
+759,TEST_760,foreign bodies
+760,TEST_761,allergens
+761,TEST_762,biological
+762,TEST_763,biological
+763,TEST_764,biological
+764,TEST_765,packaging defect
+765,TEST_766,allergens
+766,TEST_767,foreign bodies
+767,TEST_768,biological
+768,TEST_769,allergens
+769,TEST_770,other hazard
+770,TEST_771,allergens
+771,TEST_772,allergens
+772,TEST_773,allergens
+773,TEST_774,biological
+774,TEST_775,biological
+775,TEST_776,allergens
+776,TEST_777,biological
+777,TEST_778,allergens
+778,TEST_779,biological
+779,TEST_780,allergens
+780,TEST_781,allergens
+781,TEST_782,fraud
+782,TEST_783,biological
+783,TEST_784,foreign bodies
+784,TEST_785,biological
+785,TEST_786,biological
+786,TEST_787,allergens
+787,TEST_788,other hazard
+788,TEST_789,allergens
+789,TEST_790,allergens
+790,TEST_791,allergens
+791,TEST_792,allergens
+792,TEST_793,allergens
+793,TEST_794,allergens
+794,TEST_795,allergens
+795,TEST_796,biological
+796,TEST_797,allergens
+797,TEST_798,foreign bodies
+798,TEST_799,foreign bodies
+799,TEST_800,biological
+800,TEST_801,allergens
+801,TEST_802,organoleptic aspects
+802,TEST_803,foreign bodies
+803,TEST_804,allergens
+804,TEST_805,allergens
+805,TEST_806,biological
+806,TEST_807,allergens
+807,TEST_808,other hazard
+808,TEST_809,foreign bodies
+809,TEST_810,biological
+810,TEST_811,biological
+811,TEST_812,allergens
+812,TEST_813,biological
+813,TEST_814,allergens
+814,TEST_815,allergens
+815,TEST_816,biological
+816,TEST_817,other hazard
+817,TEST_818,foreign bodies
+818,TEST_819,chemical
+819,TEST_820,biological
+820,TEST_821,allergens
+821,TEST_822,allergens
+822,TEST_823,chemical
+823,TEST_824,chemical
+824,TEST_825,biological
+825,TEST_826,allergens
+826,TEST_827,fraud
+827,TEST_828,chemical
+828,TEST_829,fraud
+829,TEST_830,allergens
+830,TEST_831,allergens
+831,TEST_832,allergens
+832,TEST_833,foreign bodies
+833,TEST_834,chemical
+834,TEST_835,biological
+835,TEST_836,allergens
+836,TEST_837,fraud
+837,TEST_838,allergens
+838,TEST_839,foreign bodies
+839,TEST_840,chemical
+840,TEST_841,allergens
+841,TEST_842,fraud
+842,TEST_843,biological
+843,TEST_844,allergens
+844,TEST_845,packaging defect
+845,TEST_846,allergens
+846,TEST_847,allergens
+847,TEST_848,fraud
+848,TEST_849,allergens
+849,TEST_850,chemical
+850,TEST_851,allergens
+851,TEST_852,allergens
+852,TEST_853,biological
+853,TEST_854,chemical
+854,TEST_855,allergens
+855,TEST_856,allergens
+856,TEST_857,allergens
+857,TEST_858,chemical
+858,TEST_859,fraud
+859,TEST_860,allergens
+860,TEST_861,biological
+861,TEST_862,allergens
+862,TEST_863,biological
+863,TEST_864,foreign bodies
+864,TEST_865,allergens
+865,TEST_866,biological
+866,TEST_867,biological
+867,TEST_868,allergens
+868,TEST_869,allergens
+869,TEST_870,allergens
+870,TEST_871,biological
+871,TEST_872,biological
+872,TEST_873,chemical
+873,TEST_874,allergens
+874,TEST_875,allergens
+875,TEST_876,allergens
+876,TEST_877,allergens
+877,TEST_878,allergens
+878,TEST_879,allergens
+879,TEST_880,allergens
+880,TEST_881,allergens
+881,TEST_882,allergens
+882,TEST_883,biological
+883,TEST_884,biological
+884,TEST_885,allergens
+885,TEST_886,biological
+886,TEST_887,allergens
+887,TEST_888,biological
+888,TEST_889,allergens
+889,TEST_890,allergens
+890,TEST_891,allergens
+891,TEST_892,allergens
+892,TEST_893,chemical
+893,TEST_894,allergens
+894,TEST_895,other hazard
+895,TEST_896,biological
+896,TEST_897,biological
+897,TEST_898,biological
+898,TEST_899,chemical
+899,TEST_900,allergens
+900,TEST_901,allergens
+901,TEST_902,biological
+902,TEST_903,chemical
+903,TEST_904,allergens
+904,TEST_905,biological
+905,TEST_906,biological
+906,TEST_907,chemical
+907,TEST_908,chemical
+908,TEST_909,allergens
+909,TEST_910,fraud
+910,TEST_911,foreign bodies
+911,TEST_912,biological
+912,TEST_913,allergens
+913,TEST_914,biological
+914,TEST_915,foreign bodies
+915,TEST_916,chemical
+916,TEST_917,chemical
+917,TEST_918,chemical
+918,TEST_919,foreign bodies
+919,TEST_920,biological
+920,TEST_921,biological
+921,TEST_922,foreign bodies
+922,TEST_923,chemical
+923,TEST_924,biological
+924,TEST_925,biological
+925,TEST_926,chemical
+926,TEST_927,biological
+927,TEST_928,foreign bodies
+928,TEST_929,biological
+929,TEST_930,allergens
+930,TEST_931,allergens
+931,TEST_932,chemical
+932,TEST_933,allergens
+933,TEST_934,allergens
+934,TEST_935,allergens
+935,TEST_936,fraud
+936,TEST_937,foreign bodies
+937,TEST_938,allergens
+938,TEST_939,allergens
+939,TEST_940,biological
+940,TEST_941,chemical
+941,TEST_942,allergens
+942,TEST_943,allergens
+943,TEST_944,foreign bodies
+944,TEST_945,organoleptic aspects
+945,TEST_946,biological
+946,TEST_947,fraud
+947,TEST_948,biological
+948,TEST_949,fraud
+949,TEST_950,biological
+950,TEST_951,allergens
+951,TEST_952,foreign bodies
+952,TEST_953,chemical
+953,TEST_954,allergens
+954,TEST_955,allergens
+955,TEST_956,biological
+956,TEST_957,biological
+957,TEST_958,biological
+958,TEST_959,fraud
+959,TEST_960,biological
+960,TEST_961,biological
+961,TEST_962,other hazard
+962,TEST_963,allergens
+963,TEST_964,chemical
+964,TEST_965,biological
+965,TEST_966,biological
+966,TEST_967,biological
+967,TEST_968,allergens
+968,TEST_969,biological
+969,TEST_970,allergens
+970,TEST_971,allergens
+971,TEST_972,biological
+972,TEST_973,foreign bodies
+973,TEST_974,biological
+974,TEST_975,allergens
+975,TEST_976,biological
+976,TEST_977,biological
+977,TEST_978,biological
+978,TEST_979,allergens
+979,TEST_980,allergens
+980,TEST_981,biological
+981,TEST_982,allergens
+982,TEST_983,biological
+983,TEST_984,biological
+984,TEST_985,biological
+985,TEST_986,allergens
+986,TEST_987,allergens
+987,TEST_988,fraud
+988,TEST_989,chemical
+989,TEST_990,allergens
+990,TEST_991,allergens
+991,TEST_992,allergens
+992,TEST_993,allergens
+993,TEST_994,biological
+994,TEST_995,biological
+995,TEST_996,chemical
+996,TEST_997,allergens
